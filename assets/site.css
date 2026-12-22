@@ -121,3 +121,4 @@ body:has(#waf) footer{padding-bottom:84px}
 search{display:block}
 
 @media(max-width:759px){.card.of{flex-direction:row}.card.of .art{width:38%;flex:0 0 38%;aspect-ratio:auto;align-items:stretch}.card.of .art img{height:100%;min-height:150px}}
+.gal img{height:auto}
