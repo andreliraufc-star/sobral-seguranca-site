@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andreliraufc-star.github.io/sobral-seguranca-site/sitemap.xml
