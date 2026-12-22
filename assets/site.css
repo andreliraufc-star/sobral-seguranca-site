@@ -36,7 +36,7 @@ h2{color:#12345e;margin:30px 4px 4px;font-size:24px;letter-spacing:-.01em}.sub{m
 .art{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#fff;border-bottom:1px solid #eef2f6;overflow:hidden}
 .art img{width:100%;height:100%;object-fit:cover;display:block}
 .body{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
-.of h3{margin:0;font-size:16px;color:#12345e}.of p{margin:0;color:#46576a;font-size:13.5px}
+.of h3,.of h4{margin:0;font-size:16px;color:#12345e}.of p{margin:0;color:#46576a;font-size:13.5px}
 .of ul{margin:2px 0 0;padding-left:18px;color:#5b6b7a;font-size:13px;flex:1}.of .btn{margin-top:8px;font-size:14px;min-height:42px;padding:10px}
 .kitpreco{font-size:13px;color:#12345e;text-decoration:none;background:#fff4ec;border-radius:10px;padding:8px 10px}.kitpreco b{color:#c2410c}
 .nome{font-weight:700;font-size:14.5px;color:#1f2d3d;line-height:1.25}.sub2{color:#5b6b7a;font-size:12.5px}
@@ -104,3 +104,18 @@ footer{display:grid;gap:10px;grid-template-columns:1fr}@media(min-width:760px){f
 footer .fcol p{margin:4px 0}footer ul{list-style:none;padding:0;margin:0}footer li{margin:6px 0}footer .mini{grid-column:1/-1}
 footer.compaco{padding-bottom:100px}
 .wa.esperando{}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cath small{color:#5b6b7a}
+.busca input,.pedido select,.pedido input{border-color:#7b8a9c}
+::placeholder{color:#64748b;opacity:1}
+.wa.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility 0s .2s}
+html{scroll-padding-top:190px}html:has(.acoes){scroll-padding-bottom:100px}
+@media (max-height:500px){header,.barra{position:static}}
+body:has(#waf) footer{padding-bottom:84px}
+.tel,.chip,.mais,.of .btn,.ajuda summary,.outros a{min-height:44px}
+.saiba{padding:12px 0}.catlink{display:inline-block;padding:12px 4px}
+.aval figcaption::before{content:"★★★★★ "/""}
+.card h4{margin:0 0 4px;color:#12345e;font-size:16px}
+.passos{margin:0;padding-left:22px;color:#46576a}.passos li{margin:6px 0}.passos b{color:#12345e}
+search{display:block}
