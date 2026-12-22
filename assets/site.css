@@ -134,3 +134,7 @@ search{display:block}
 .prod .body::after{content:"Ver detalhes ›";font-size:13.5px;font-weight:700;color:#0b4f8a;padding-top:2px}
 footer li{margin:0}footer li a,footer .fcol p a{display:inline-block;padding:10px 0}
 .btn:active,.wa:active,.acoes a:active{transform:translateY(1px);filter:brightness(.92)}
+.gal picture{flex:0 0 85%;max-width:480px;display:block;scroll-snap-align:start}
+.gal picture img,.gal picture:only-child img{width:100%;max-width:none;display:block}
+.gal picture:only-child{flex-basis:100%;max-width:none}
+.gal:has(>picture:only-child){overflow:visible}
