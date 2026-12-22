@@ -122,3 +122,15 @@ search{display:block}
 
 @media(max-width:759px){.card.of{flex-direction:row}.card.of .art{width:38%;flex:0 0 38%;aspect-ratio:auto;align-items:stretch}.card.of .art img{height:100%;min-height:150px}}
 .gal img{height:auto}
+.gal picture:only-child img{width:100%;max-width:none}
+/* ajustes do designer */
+.wa,.acoes a{display:flex;align-items:center;justify-content:center}
+.btn.wa1::before,.wa::before,.acoes a::before{content:"";flex:0 0 20px;width:20px;height:20px;margin-right:8px;background:currentColor;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/><path d='M8.5 7.5c0 4 3.5 8 8 8l1-2-2.5-1-1 1c-1.5-.5-3-2-3.5-3.5l1-1-1-2.5z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/><path d='M8.5 7.5c0 4 3.5 8 8 8l1-2-2.5-1-1 1c-1.5-.5-3-2-3.5-3.5l1-1-1-2.5z'/></svg>") center/contain no-repeat}
+@media(max-width:559px){.hbtn .btn.wa1{flex-basis:100%;min-height:52px;font-size:16px}.hbtn .btn.sec{min-height:44px;font-size:14px}}
+.aviso{background:#eef4fa;border-color:#c9d6e2;color:#12345e}.aviso a{font-weight:800}
+.selos a{color:inherit;text-decoration:none}
+.chips{padding-right:40px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent)}
+.price small{font-size:12.5px;color:#5b6b7a}.sub2{font-size:13.5px}.nota,.mini{font-size:13px}.meta{font-size:14px}
+.prod .body::after{content:"Ver detalhes ›";font-size:13.5px;font-weight:700;color:#0b4f8a;padding-top:2px}
+footer li{margin:0}footer li a,footer .fcol p a{display:inline-block;padding:10px 0}
+.btn:active,.wa:active,.acoes a:active{transform:translateY(1px);filter:brightness(.92)}
